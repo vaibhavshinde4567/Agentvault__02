@@ -1,0 +1,6 @@
+{
+  "name": "AgentVault",
+  "description": "Developer-first security, identity, policy, delegation, and runtime governance layer for autonomous AI agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
